@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="description" content="Bloomshift — puzzle game HTML5 gratuito di SAVAELYON: fai scorrere righe e colonne per far fiorire il giardino.">
+<meta name="theme-color" content="#10241f">
+<title>Bloomshift — SAVAELYON</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand"><img src="assets/logo.svg" alt="" width="34" height="34"><span>Bloomshift</span></div>
+    <div class="tools">
+      <button id="btnLang" class="icon-btn" aria-label="Lingua / Language">EN</button>
+      <button id="btnSound" class="icon-btn" aria-label="Suono / Sound" aria-pressed="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="mute" d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <button id="btnPause" class="icon-btn" aria-label="Pausa / Pause" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2" fill="currentColor"/><rect x="14" y="5" width="4" height="14" rx="1.2" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="stage">
+    <section id="hud" aria-live="polite">
+      <div class="stat"><span class="lbl" data-i18n="level">Livello</span><strong id="hudLevel">1</strong></div>
+      <div class="stat goal"><span class="lbl" data-i18n="goal">Obiettivo</span><strong><span id="hudScore">0</span><small> / <span id="hudTarget">0</span></small></strong><div class="bar"><i id="hudBar"></i></div></div>
+      <div class="stat"><span class="lbl" data-i18n="moves">Mosse</span><strong id="hudMoves">0</strong></div>
+    </section>
+    <div id="boardWrap">
+      <canvas id="board" aria-label="Griglia di gioco Bloomshift"></canvas>
+      <div id="toast" aria-live="polite"></div>
+    </div>
+    <p id="hint" data-i18n="hint">Trascina una riga o una colonna per farla scorrere. Allinea 3 o più fiori uguali.</p>
+  </main>
+
+  <footer id="footer">
+    <span>© SAVAELYON</span>
+    <button id="btnSupport" class="link-btn" data-i18n="support">Supporta il progetto</button>
+    <a href="https://savaeyon-coder.github.io" target="_blank" rel="noopener">SAVAELYON Store</a>
+  </footer>
+</div>
+
+<div id="overlay" class="overlay">
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="panelTitle">
+    <img class="panel-logo" src="assets/logo.svg" alt="" width="72" height="72">
+    <h1 id="panelTitle">Bloomshift</h1>
+    <p id="panelText"></p>
+    <div id="panelStars" class="stars" hidden></div>
+    <div id="levelSelect" class="levels" hidden></div>
+    <div id="panelButtons" class="buttons"></div>
+    <p id="panelBest" class="best"></p>
+  </div>
+</div>
+
+<div id="supportOverlay" class="overlay" hidden>
+  <div class="panel support" role="dialog" aria-modal="true" aria-labelledby="supportTitle">
+    <h2 id="supportTitle" data-i18n="supportTitle">Supporta il progetto</h2>
+    <p data-i18n="supportText">Bloomshift è gratuito. Se ti piace, puoi sostenere SAVAELYON con una donazione in USDC.</p>
+    <div class="addr">
+      <div class="addr-head"><strong>USDC</strong> · <span>EVM (Ethereum, Base, Polygon, Arbitrum…)</span></div>
+      <div class="addr-row"><code id="addrEvm">0xd503F3057419eF3117bfE0C1C1c4182d04484857</code><button class="copy" data-copy="addrEvm" data-i18n="copy">Copia</button></div>
+    </div>
+    <div class="addr">
+      <div class="addr-head"><strong>USDC</strong> · <span>Solana</span></div>
+      <div class="addr-row"><code id="addrSol">3gpNRr4pZqwpsXW6Ta1sFhJxSfdC824foT99fKM6ZEGp</code><button class="copy" data-copy="addrSol" data-i18n="copy">Copia</button></div>
+    </div>
+    <p class="note" data-i18n="supportNote">Invia solo USDC sulla rete indicata. Controlla sempre l'indirizzo prima di inviare.</p>
+    <div class="buttons">
+      <a class="btn secondary" href="https://savaeyon-coder.github.io" target="_blank" rel="noopener" data-i18n="visitStore">Visita la vetrina SAVAELYON</a>
+      <button id="btnSupportClose" class="btn" data-i18n="close">Chiudi</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/game.js"></script>
+</body>
+</html>

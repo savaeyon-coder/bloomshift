@@ -1,0 +1,21 @@
+Bloomshift — Licenza / License
+
+© 2026 SAVAELYON. Tutti i diritti riservati. / All rights reserved.
+
+ITALIANO
+Bloomshift (codice, grafica, suoni, nome e logo) è di proprietà di SAVAELYON.
+Il gioco è gratuito da giocare online. Questa licenza NON è open source.
+È consentito giocare e condividere il link alla versione ufficiale.
+Non è consentito copiare, modificare, ridistribuire, ripubblicare su altri siti o portali,
+vendere o sfruttare commercialmente il gioco o parti di esso senza autorizzazione scritta di SAVAELYON.
+Per licenze, partnership o pubblicazione su portali: https://savaeyon-coder.github.io
+Il gioco è fornito "così com'è", senza garanzie.
+
+ENGLISH
+Bloomshift (code, graphics, sounds, name and logo) is owned by SAVAELYON.
+The game is free to play online. This license is NOT open source.
+You may play it and share the link to the official version.
+You may not copy, modify, redistribute, republish on other sites or portals,
+sell or commercially exploit the game or any part of it without written permission from SAVAELYON.
+For licensing, partnerships or portal publishing: https://savaeyon-coder.github.io
+The game is provided "as is", without warranty.
